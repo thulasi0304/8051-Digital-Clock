@@ -17,5 +17,4 @@ This project demonstrates a digital clock using the AT89C51 microcontroller and 
 - STARTUP.A51 – Startup file
 - Circuit.png – Proteus circuit diagram
 
-## Author
-Thulasi Sankar
+
